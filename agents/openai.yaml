@@ -1,0 +1,4 @@
+interface:
+  display_name: "ENVI GUI Workflow"
+  short_description: "Operate ENVI and capture authentic GUI evidence"
+  default_prompt: "Use $envi-mosaicking as a reusable guide to operate ENVI's GUI and capture authentic process screenshots for this task."
